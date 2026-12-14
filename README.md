@@ -97,11 +97,11 @@ Based on the insights above, here are key strategies that countries and stakehol
 
 - **India**: Support fast-growing sectors like pharma, fintech, and edtech through infrastructure development and tax incentives.
 - **U.S.**: Reinforce dominance in finance and tech by expanding R&D funding and access to venture capital.
-- **China**: Despite fewer billionaires, manufacturing wealth grew by 23%—continue building global supply chain partnerships in this sector.
+- **China**: Despite fewer billionaires, manufacturing wealth grew by 23%. My advice would be to continue building global supply chain partnerships in this sector.
 
 2. Double Down on High-Median-Wealth Industries
 
-- **Finance & Tech**: These industries continue to generate the most billionaire wealth—ideal for targeting investment strategies and wealth management products.
+- **Finance & Tech**: These industries continue to generate the most billionaire wealth, which is ideal for targeting investment strategies and wealth management products.
 - **Manufacturing**: Its growing billionaire base reflects the scalability of industrial entrepreneurship, especially in emerging markets.
 
 3. Expand Economic Participation
